@@ -1,6 +1,6 @@
 # cv-website
 
-My humble website. One HTML file, one stylesheet, no JavaScript.
+My humble website. One HTML file, one stylesheet, no framework.
 
 ```sh
 bun install

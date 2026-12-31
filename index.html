@@ -115,7 +115,9 @@
                 Staff Technical Lead, <a href="https://www.qlik.com/">Qlik</a>
               </h3>
               <p class="meta">
-                <time datetime="2024-04">Apr 2024</time> &ndash; Present
+                <time datetime="2024-04">Apr 2024</time> &ndash; Present<span
+                  class="duration"
+                ></span>
                 &middot; Lund, Sweden
               </p>
             </div>
@@ -165,7 +167,8 @@
               </h3>
               <p class="meta">
                 <time datetime="2021-03">Mar 2021</time> &ndash;
-                <time datetime="2024-03">Mar 2024</time> &middot; Lund, Sweden
+                <time datetime="2024-03">Mar 2024</time
+                ><span class="duration"></span> &middot; Lund, Sweden
               </p>
             </div>
           </header>
@@ -227,7 +230,8 @@
               </h3>
               <p class="meta">
                 <time datetime="2020-10">Oct 2020</time> &ndash;
-                <time datetime="2021-03">Mar 2021</time> &middot; Lund, Sweden
+                <time datetime="2021-03">Mar 2021</time
+                ><span class="duration"></span> &middot; Lund, Sweden
               </p>
             </div>
           </header>
@@ -253,7 +257,8 @@
               </h3>
               <p class="meta">
                 <time datetime="2017-11">Nov 2017</time> &ndash;
-                <time datetime="2020-10">Oct 2020</time> &middot; Lund, Sweden
+                <time datetime="2020-10">Oct 2020</time
+                ><span class="duration"></span> &middot; Lund, Sweden
               </p>
             </div>
           </header>
@@ -314,8 +319,8 @@
               </h3>
               <p class="meta">
                 <time datetime="2016-08">Aug 2016</time> &ndash;
-                <time datetime="2017-11">Nov 2017</time> &middot; Reykjavík,
-                Iceland
+                <time datetime="2017-11">Nov 2017</time
+                ><span class="duration"></span> &middot; Reykjavík, Iceland
               </p>
             </div>
           </header>
@@ -365,8 +370,9 @@
               </h3>
               <p class="meta">
                 <time datetime="2016-01">Jan 2016</time> &ndash;
-                <time datetime="2016-07">Jul 2016</time> &middot; College Park,
-                Maryland, USA
+                <time datetime="2016-07">Jul 2016</time
+                ><span class="duration"></span> &middot; College Park, Maryland,
+                USA
               </p>
             </div>
           </header>
@@ -424,5 +430,26 @@
     </main>
 
     <footer><a href="#">Back to the top</a></footer>
+
+    <!-- Classic script on purpose: Vite moves inline modules to a separate file. -->
+    <script>
+      if (Intl.DurationFormat) {
+        const format = new Intl.DurationFormat("en", { style: "long" });
+        const now = new Date();
+        const toMonths = (time) => {
+          if (!time) return now.getFullYear() * 12 + now.getMonth();
+          const [year, month] = time.dateTime.split("-").map(Number);
+          return year * 12 + month - 1;
+        };
+
+        for (const el of document.querySelectorAll(".duration")) {
+          const [start, end] = el.parentElement.querySelectorAll("time");
+          const total = toMonths(end) - toMonths(start);
+          const years = Math.floor(total / 12);
+
+          el.textContent = ` (${format.format({ years, months: total % 12 })})`;
+        }
+      }
+    </script>
   </body>
 </html>
