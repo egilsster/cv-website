@@ -1,8 +1,12 @@
 {
-  "extends": "@tsconfig/svelte/tsconfig.json",
-  "include": ["**/*", "*"],
-  "exclude": ["node_modules/*", "build/*", "public/*"],
   "compilerOptions": {
-    "types": ["svelte"]
-  }
+    "target": "esnext",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "lib": ["esnext"],
+    "types": ["bun"],
+    "strict": true,
+    "noEmit": true
+  },
+  "include": ["*.ts"]
 }
