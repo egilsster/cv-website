@@ -11,6 +11,9 @@
   "scripts": {
     "dev": "bun ./index.html",
     "build": "bun build.ts",
-    "check": "bun fmt --check"
+    "check": "bun fmt --check && bun check --no-script"
+  },
+  "devDependencies": {
+    "@types/bun": "1.5.0"
   }
 }
