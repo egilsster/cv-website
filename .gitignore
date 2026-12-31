@@ -3,3 +3,6 @@
 node_modules/
 dist/
 .eslintcache
+
+# Contains a phone number, keep it out of the public repo
+CV.pdf

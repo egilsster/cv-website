@@ -1,8 +1,0 @@
-{
-  "extends": "@tsconfig/svelte/tsconfig.json",
-  "include": ["**/*", "*"],
-  "exclude": ["node_modules/*", "build/*", "public/*"],
-  "compilerOptions": {
-    "types": ["svelte"]
-  }
-}
