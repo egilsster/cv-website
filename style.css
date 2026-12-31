@@ -3,6 +3,7 @@
     ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas,
     "DejaVu Sans Mono", monospace;
   --bg: oklch(20.8% 0.042 265.755);
+  --bg-end: oklch(20.8% 0.055 300);
   --edge: oklch(86.9% 0.022 252.894);
   --text: oklch(87.2% 0.01 258.338);
   --muted: oklch(70.7% 0.022 261.325);
@@ -16,7 +17,7 @@
 }
 
 html {
-  background: var(--bg);
+  background: var(--bg) linear-gradient(var(--bg), var(--bg-end));
   scrollbar-width: thin;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
