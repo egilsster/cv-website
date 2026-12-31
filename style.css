@@ -73,7 +73,7 @@ footer {
 .intro {
   display: grid;
   gap: 1rem;
-  margin-block: 6rem;
+  margin-block: 2.5rem 6rem;
   font-size: 0.875rem;
   line-height: 1.25rem;
 }
@@ -202,6 +202,10 @@ footer {
 }
 
 @media (min-width: 40rem) {
+  .intro {
+    margin-top: 6rem;
+  }
+
   h1,
   .lead {
     font-size: 1.25rem;
