@@ -113,32 +113,20 @@ h2 {
 }
 
 .skills {
-  margin: 0;
-}
-
-.skills dt {
-  margin-bottom: 0.25rem;
-  text-decoration: underline;
-}
-
-.skills dd {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.25rem 2rem;
   margin: 0;
   font-size: 0.875rem;
   line-height: 1.25rem;
 }
 
-.skills ul {
+.skills dt {
+  font-weight: 600;
+}
+
+.skills dd {
   margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.skills li {
-  display: inline;
-}
-
-.skills li:not(:last-child)::after {
-  content: ", ";
 }
 
 .job,
@@ -231,20 +219,6 @@ footer {
   .education h2 {
     font-size: 1.5rem;
     line-height: 2rem;
-  }
-
-  .skills {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 1rem;
-  }
-
-  .skills li {
-    display: block;
-  }
-
-  .skills li:not(:last-child)::after {
-    content: none;
   }
 }
 
