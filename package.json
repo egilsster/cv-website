@@ -9,12 +9,8 @@
   "license": "MIT",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "serve": "vite preview",
+    "dev": "bun ./index.html",
+    "build": "bun build.ts",
     "check": "bun fmt --check"
-  },
-  "devDependencies": {
-    "vite": "8.4.6"
   }
 }

@@ -31,7 +31,6 @@ body {
   padding: 0.75rem 0.75rem 1rem;
   border-block: 4px solid var(--edge);
   color: var(--text);
-  /* Longhands: the minifier moves `font` after font-size-adjust, resetting it. */
   font-family: system-ui, sans-serif;
   font-size: 1rem;
   line-height: 1.5;
